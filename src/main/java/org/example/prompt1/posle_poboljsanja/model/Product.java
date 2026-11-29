@@ -1,21 +1,18 @@
-package org.example;
+package org.example.prompt1.posle_poboljsanja.model;
+
 
 public class Product {
 
-    private String name;
-    private double price;
+    private final String name;
+    private final double price;
 
     public Product(String name, double price) {
         if (name == null || name.trim().isEmpty()) {
-            throw new IllegalArgumentException(
-                    "Naziv proizvoda ne sme biti prazan."
-            );
+            throw new IllegalArgumentException("Product name cannot be empty.");
         }
 
         if (price < 0 || Double.isNaN(price) || Double.isInfinite(price)) {
-            throw new IllegalArgumentException(
-                    "Cena proizvoda mora biti validna i nenegativna."
-            );
+            throw new IllegalArgumentException("Invalid product price.");
         }
 
         this.name = name.trim();
@@ -32,11 +29,9 @@ public class Product {
 
     @Override
     public String toString() {
-        return "Product{" +
-                "name='" + name + '\'' +
-                ", price=" + price +
-                '}';
+        return name + " - " + price + " RSD";
     }
 }
+
 
 

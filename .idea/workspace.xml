@@ -5,14 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dc0d5e63-026a-41a3-b215-40b8ef13d63e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/prompt1/posle_poboljsanja/model/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/prompt1/posle_poboljsanja/model/Store.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/prompt1/posle_poboljsanja/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Product.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/ProductSearchService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Store.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/example/ProductSearchServiceTest.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,9 +30,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="3MQ8mDYEZAfzARbTWV2QYokhv4I" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -40,29 +41,77 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.AlgorithmTesting.executor": "Run",
+    "Application.AlgorithmTests.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.PalindromeMain.executor": "Run",
+    "Application.PalindromeMain2.executor": "Run",
+    "Application.SortingPerformanceTest.executor": "Run",
+    "JUnit.AllSortingAlgorithmsTest.executor": "Run",
+    "JUnit.BubbleSortTest.executor": "Run",
+    "JUnit.DocumentReaderTest.executor": "Run",
+    "JUnit.InsertionSortTest.executor": "Run",
+    "JUnit.PalindromeCheckerTest.executor": "Run",
+    "JUnit.PalindromeMain2Test.executor": "Run",
+    "JUnit.PalindromeManagerTest.executor": "Run",
+    "JUnit.PalindromeTest.executor": "Run",
     "JUnit.ProductSearchServiceTest.executor": "Run",
+    "JUnit.ProductServiceTest.executor": "Run",
+    "JUnit.ProductValidatorTest.executor": "Run",
+    "JUnit.SelectionSortTest.executor": "Run",
+    "JUnit.SelectionSortTest.shouldSortUnsortedArray.executor": "Run",
+    "JUnit.SortingAlgorithmsTest.executor": "Run",
+    "JUnit.SortingAlgorithmsTest.testBubbleSort.executor": "Run",
+    "JUnit.TextProcessorTest.executor": "Run",
+    "JUnit.posle_poboljsanja in NSI_Tutorijal.executor": "Run",
+    "JUnit.pre_poboljsanja in NSI_Tutorijal.executor": "Run",
+    "JUnit.prompt1 in NSI_Tutorijal.executor": "Run",
+    "JUnit.prompt3 in NSI_Tutorijal.executor": "Run",
+    "Maven.NSI_Tutorijal [clean].executor": "Run",
+    "Maven.NSI_Tutorijal [compile].executor": "Run",
+    "Maven.NSI_Tutorijal [test].executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/Djordje/elfak/Master/NSI/Tutorijal/NSI_Tutorijal/src/test/java/org/example/prompt3/posle_poboljsanja",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "terminal",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="JUnit.ProductSearchServiceTest">
-    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="org.example.Main" />
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\Djordje\elfak\Master\NSI\Tutorijal\NSI_Tutorijal\src\test\java\org\example\prompt3\posle_poboljsanja" />
+      <recent name="E:\Djordje\elfak\Master\NSI\Tutorijal\NSI_Tutorijal\src\main\java\org\example\prompt3\posle_poboljsanja" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\Djordje\elfak\Master\NSI\Tutorijal\NSI_Tutorijal\src\main\java\org\example\prompt1\pre_poboljsanja" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="org.example.prompt3.posle_poboljsanja.processor" />
+      <recent name="org.example.prompt3.posle_poboljsanja.manager" />
+      <recent name="org.example.prompt3.posle_poboljsanja.checker" />
+      <recent name="org.example.prompt3.posle_poboljsanja.reader" />
+      <recent name="org.example.prompt1" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.example.prompt3.posle_poboljsanja.service" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.SortingAlgorithmsTest">
+    <configuration name="AlgorithmTests" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.prompt2.pre_poboljsanja.AlgorithmTests" />
       <module name="NSI_Tutorijal" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.example.*" />
+          <option name="PATTERN" value="org.example.prompt2.pre_poboljsanja.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -70,25 +119,67 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ProductSearchServiceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="ProductValidatorTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="NSI_Tutorijal" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="org.example.*" />
+          <option name="PATTERN" value="org.example.prompt1.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="org.example" />
-      <option name="MAIN_CLASS_NAME" value="org.example.ProductSearchServiceTest" />
+      <option name="PACKAGE_NAME" value="org.example.prompt1" />
+      <option name="MAIN_CLASS_NAME" value="org.example.prompt1.ProductValidatorTest" />
       <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SortingAlgorithmsTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="NSI_Tutorijal" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.prompt2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.prompt2" />
+      <option name="MAIN_CLASS_NAME" value="org.example.prompt2.SortingAlgorithmsTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SortingAlgorithmsTest.testBubbleSort" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="NSI_Tutorijal" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.prompt2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.prompt2" />
+      <option name="MAIN_CLASS_NAME" value="org.example.prompt2.SortingAlgorithmsTest" />
+      <option name="METHOD_NAME" value="testBubbleSort" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="prompt1 in NSI_Tutorijal" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="NSI_Tutorijal" />
+      <option name="TEST_OBJECT" value="directory" />
+      <dir value="$PROJECT_DIR$/src/test/java/org/example/prompt1" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.ProductSearchServiceTest" />
-        <item itemvalue="Application.Main" />
+        <item itemvalue="JUnit.SortingAlgorithmsTest" />
+        <item itemvalue="Application.AlgorithmTests" />
+        <item itemvalue="JUnit.SortingAlgorithmsTest.testBubbleSort" />
+        <item itemvalue="JUnit.prompt1 in NSI_Tutorijal" />
+        <item itemvalue="JUnit.ProductValidatorTest" />
       </list>
     </recent_temporary>
   </component>
@@ -108,11 +199,33 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1795271591854</updated>
-      <workItem from="1795271592902" duration="2191000" />
+      <workItem from="1795271592902" duration="3257000" />
+      <workItem from="1795294676786" duration="196000" />
+      <workItem from="1795297747189" duration="1334000" />
+      <workItem from="1795355979400" duration="5992000" />
+      <workItem from="1795439802183" duration="605000" />
+      <workItem from="1795787875074" duration="12467000" />
+      <workItem from="1795877449864" duration="1754000" />
+      <workItem from="1795959866917" duration="4055000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
