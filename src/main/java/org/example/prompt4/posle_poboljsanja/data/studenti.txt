@@ -1,0 +1,8 @@
+Milan;Jakovljevic;22;racunarstvo i informatika;[digitalna elektronika:8,mobilni komunikacioni sistemi:9,engleski jezik 1:10,logicko projektovanje:7];
+Katarina;Djordjevic;1;elektronika;[numericka matematika:6,digitalna elektronika:8,signali i sistemi:10,metrologija elektricnih velicina:7];
+Djordje;Krstic;23;racunarstvo i informatika;[numericki algoritmi:8,teorija grafova:9,objektno-orjentisano programiranje:10,diskretna matematika:6,logicko projektovanje:7];
+Igor;Rajkovic;21;komunikacije i informacione tehnologije;[matematika 3:7,racunarske igre:10, funkcionalna verifikacija:8,osnovi telekomunikacija:9];
+Mina;Vuletic;23;elektronske komponente i mikrosistemi;[osnovi elektronike:10];
+Sara;Cadzic;19;[digitalna elektronika:9,engleski jezik 1:8,engleski jezik 2:9,inzenjersko preduzetnistvo:10,objektno orjentisano projektovanje:8];
+Marko;markovic;22;racunarstvo i informatika;[];
+;Ignjatovic;19;[digitalna elektronika:9,engleski jezik 1:8,engleski jezik 2:9,inzenjersko preduzetnistvo:10,objektno orjentisano projektovanje:8];

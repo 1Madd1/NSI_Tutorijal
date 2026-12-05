@@ -30,7 +30,6 @@ Nakon kreiranja svih promptova, dobijeni odgovori će biti zabeleženi i testira
 - Maven
 - Python
 - Veštačka inteligencija (AI)
-- [Ostale tehnologije]
 
 ## Preduslovi
 
@@ -53,4 +52,14 @@ Nakon kreiranja svih promptova, dobijeni odgovori će biti zabeleženi i testira
 
 ## Korišćenje
 
-Uputstvo za pokretanje aplikacije.
+- Što se tiče pokretanje ove aplikacije, potrebno je da otvorite novi prozor na web pregledaču u incognito mode (radi da ne pamti prethodne razgovore),
+izaberite prompt koji želite da počnete od (npr. prompt 2), odradite prvo loše promptovanje (ako ne znate kako, ispratite dokumentaciju za navedeni prompt),
+onda dobro promptovanje gde se pravilno koristi navedena tehnika.
+
+- Kada završite oba načina promptovanja, morate opet da otvorite novi prozor u incognito mode za druge tehnike promptovanja.
+
+> [!IMPORTANT]
+> Nije garantovano da će te dobiti isti rezultat promptova kod ChatGPT-a kao u dokumentaciji pošto rezultat promptova varira od osobe do osobe,
+> a i sam ChatGPT ima mogućnost da halucinira neki put.
+> TopCited Does ChatGPT Give the Same Answer Every Time: How Often Do ChatGPT Answers Change? Are ChatGPT Citations Consistent?
+> https://topcited.ai/blog/chatgpt-same-answer-every-time-primer (link ka TopCited blogu o razlici rezultata istih promptova)

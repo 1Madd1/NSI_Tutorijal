@@ -1,0 +1,3 @@
+Ana;Stasic;21;komunikacije i informacione tehnologije;[matematika 3:7;digitalna elektronika:9;metrologija elektricnih velicina:10;arhitekture digitalnih sistema:7;racunarske igre:6];
+Petar;Petrovic;20;elektronika;[osnovi elektronike:8;numericka matematika:6]
+Nina;Aleksic;21;komunikacije i informacione tehnologije;[matematika 3:8;arhitekture digitalnih sistema:10]
