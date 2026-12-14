@@ -250,7 +250,7 @@ Potrebno je da Java bude verzije 21 ili kompatibilna instalacija JDK-a koja omog
 
 Izgradnja projekta može se izvrši na side menu za maven i kliknite prvo na clean (sačekajte da to izvrši) pa compile:
 
-![Clean i compile projekta](../slike_za_dokumentaciju/Slika1_za_dokumentaciju.png)
+![Clean i compile projekta](../slike_za_dokumentaciju/Slika2_za_dokumentaciju.png)
 
 Prva komanda briše prethodne rezultate izgradnje, a druga kompajlira izvorni kod.
 
