@@ -6,8 +6,8 @@
 2. [Problem i motivacija](#2-problem-i-motivacija)
 3. [Tehnike promptovanja i primeri](#3-tehnike-promptovanja-i-primeri)
    - [3.1 Prompt 1 – Promptovanje zasnovano na ograničenjima (Constraint-based Prompting)](#31-prompt-1--promptovanje-zasnovano-na-ograničenjima-constraint-based-prompting)
-   - [3.2 Prompt 2 – Promptovanje zasnovano na ulozi (Role Prompting)](#32-prompt-2-–promptovanje-zasnovano-na-ulozi-role-prompting)
-   - [3.3 Prompt 3 – Planiranje pre generisanja koda (Plan-first Prompting)](#33-prompt-3-–planiranje-pre-generisanja-koda-plan-first-prompting)
+   - [3.2 Prompt 2 – Promptovanje zasnovano na ulozi (Role Prompting)](#32-prompt-2--promptovanje-zasnovano-na-ulozi-role-prompting)
+   - [3.3 Prompt 3 – Planiranje pre generisanja koda (Plan-first Prompting)](#33-prompt-3--planiranje-pre-generisanja-koda-plan-first-prompting)
    - [3.4 Prompt 4 – Promptovanje pomoću primera (Few-Shot Prompting)](#34-prompt-4-–promptovanje-pomoću-primera-few-shot-prompting))
    - [3.5 Prompt 5 – Iterativno promptovanje (Iterative Prompting)](#35-prompt-5-–iterativno-promptovanje-iterative-prompting)
 4. [Metodologija rada i poređenje](#4-metodologija-rada-i-poređenje)
@@ -238,7 +238,7 @@ Potrebno je da Java bude verzije 21 ili kompatibilna instalacija JDK-a koja omog
 
 Izgradnja projekta može se izvrši na side menu za maven i kliknite prvo na clean (sačekajte da to izvrši) pa compile:
 
-![Clean i compile projekta](#slike_za_dokumentaciju/slika1_za_dokumentaciju.png)
+![Clean i compile projekta](#../slike_za_dokumentaciju/slika1_za_dokumentaciju.png)
 
 Ova komanda briše prethodne rezultate izgradnje i kompajlira izvorni kod.
 
