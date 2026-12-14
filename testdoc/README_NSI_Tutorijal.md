@@ -17,7 +17,7 @@
    - [7.1. Preduslovi](#71-preduslovi)
    - [7.2. Nalozi, pretplate i hardver](#72-nalozi-pretplate-i-hardver)
    - [7.3. Procena troškova i datum provere](#73-procena-troškova-i-datum-provere)
-8. [Preduslovi i troškovi](#preduslovi-i-troškovi)
+8. [Preduslovi i troškovi](#8-preduslovi-i-troškovi)
    - [8.1. Preuzimanje projekta](#81-preuzimanje-projekta)
    - [8.2. Provera instaliranih alata](#82-provera-instaliranih-alata)
    - [8.3. Otvaranje u IntelliJ IDEA](#83-otvaranje-u-intellij-idea)
@@ -28,7 +28,7 @@
    - [9.1. Automatizovani testovi](#91-automatizovani-testovi)
    - [9.2. Ponavljanje prompt eksperimenata](#92-ponavljanje-prompt-eksperimenata)
 10. [Ograničenja](#10-ograničenja)
-11. [Upotreba AI-ja](#11-upotreba-ai--ja)Korišćeni AI alat
+11. [Upotreba AI-ja](#11-upotreba-ai--ja)
    - [11.1. Korišćeni AI alat](#111-korišćeni-ai-alat)
    - [11.2. Način korišćenja](#112-način-korišćenja)
    - [11.3. Odgovornost i provera AI generisanog sadržaja](#113-odgovornost-i-provera-ai-generisanog-sadržaja)
