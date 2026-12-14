@@ -3,17 +3,20 @@
 ## Sadržaj
 
 1. [Opis projekta](#1-opis-projekta)
-2. [Problem i motivacija](#problem-i-motivacija)
-3. [Tehnike promptovanja i primeri](#tehnike-promptovanja-i-primeri)
-   - [Prompt 1 – Promptovanje zasnovano na ograničenjima (Constraint-based Prompting)](#zero-shot-prompting)
-   - [Prompt 2 – Promptovanje zasnovano na ulozi (Role Prompting)](#Prompt 2 – Promptovanje zasnovano na ulozi (Role Prompting))
-   - [Chain-of-thought prompting](#chain-of-thought-prompting)
-   - [Iterativno preciziranje](#iterativno-preciziranje)
-   - [Role prompting](#role-prompting)
-4. [Metodologija eksperimenta](#metodologija-eksperimenta)
-5. [Struktura repozitorijuma](#struktura-repozitorijuma)
-6. [Pokretanje i reprodukcija eksperimenata](#pokretanje-i-reprodukcija-eksperimenata)
-7. [Poređenje rezultata](#poređenje-rezultata)
+2. [Problem i motivacija](#2-problem-i-motivacija)
+3. [Tehnike promptovanja i primeri](#3-tehnike-promptovanja-i-primeri)
+   - [3.1. Prompt 1 – Promptovanje zasnovano na ograničenjima (Constraint-based Prompting)](#31-prompt-1-–promptovanje-zasnovano-na-ograničenjima-constraint-based-prompting)
+   - [3.2. Prompt 2 – Promptovanje zasnovano na ulozi (Role Prompting)](#32-prompt-2-–promptovanje-zasnovano-na-ulozi-role-prompting)
+   - [3.3. Prompt 3 – Planiranje pre generisanja koda (Plan-first Prompting)](#33-prompt-3-–planiranje-pre-generisanja-koda-plan-first-prompting)
+   - [3.4. Prompt 4 – Promptovanje pomoću primera (Few-Shot Prompting)](#34-prompt-4-–promptovanje-pomoću-primera-few-shot-prompting))
+   - [3.5. Prompt 5 – Iterativno promptovanje (Iterative Prompting)](#35-prompt-5-–iterativno-promptovanje-iterative-prompting)
+4. [Metodologija rada i poređenje](#4-metodologija-rada-i-poređenje)
+5. [Struktura repozitorijuma](#5-struktura-repozitorijuma)
+6. [Tehnologije i alati](#6-tehnologije-i-alati)
+7. [Preduslovi i troškovi](#7-preduslovi-i-troškovi)
+   - [7.1 Preduslovi](#71-preduslovi)
+   - [7.2 Nalozi, pretplate i hardver](#72-nalozi-pretplate-i-hardver)
+   - [7.3 Procena troškova i datum provere](#73-procena-troškova-i-datum-provere)
 8. [Preduslovi i troškovi](#preduslovi-i-troškovi)
 9. [Ograničenja](#ograničenja)
 10. [Upotreba AI-ja](#upotreba-ai-ja)
@@ -233,11 +236,9 @@ Potrebno je da Java bude verzije 21 ili kompatibilna instalacija JDK-a koja omog
 
 ### 8.4. Izgradnja projekta
 
-Iz korenskog direktorijuma projekta pokrenuti:
+Izgradnja projekta može se izvrši na side menu za maven i kliknite prvo na clean (sačekajte da to izvrši) pa compile:
 
-```bash
-mvn clean compile
-```
+![Clean i compile projekta](#slike_za_dokumentaciju/slika1_za_dokumentaciju.png)
 
 Ova komanda briše prethodne rezultate izgradnje i kompajlira izvorni kod.
 

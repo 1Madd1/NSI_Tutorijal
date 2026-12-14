@@ -22,6 +22,10 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider"><![CDATA[{
+  "isMigrated": true
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -31,57 +35,58 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.AlgorithmTesting.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AlgorithmTests.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PalindromeMain.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PalindromeMain2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SortingPerformanceTest.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TextToClassConverterMain.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TextToClassConverterMain2.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.AllSortingAlgorithmsTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.BubbleSortTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.DocumentReaderTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.InsertionSortTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.PalindromeCheckerTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.PalindromeMain2Test.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.PalindromeManagerTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.PalindromeTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.ProductSearchServiceTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.ProductServiceTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.ProductValidatorTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.SelectionSortTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.SelectionSortTest.shouldSortUnsortedArray.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.SortingAlgorithmsTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.SortingAlgorithmsTest.testBubbleSort.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.TextProcessorTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.posle_poboljsanja in NSI_Tutorijal.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.pre_poboljsanja in NSI_Tutorijal.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.prompt1 in NSI_Tutorijal.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.prompt3 in NSI_Tutorijal.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.NSI_Tutorijal [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.NSI_Tutorijal [compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.NSI_Tutorijal [test].executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;E:/Djordje/elfak/Master/NSI/Tutorijal/NSI_Tutorijal/src/test/java/org/example/prompt3/posle_poboljsanja&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AlgorithmTesting.executor": "Run",
+    "Application.AlgorithmTests.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.PalindromeMain.executor": "Run",
+    "Application.PalindromeMain2.executor": "Run",
+    "Application.SortingPerformanceTest.executor": "Run",
+    "Application.TextToClassConverterMain.executor": "Run",
+    "Application.TextToClassConverterMain2.executor": "Run",
+    "JUnit.AllSortingAlgorithmsTest.executor": "Run",
+    "JUnit.BubbleSortTest.executor": "Run",
+    "JUnit.DocumentReaderTest.executor": "Run",
+    "JUnit.InsertionSortTest.executor": "Run",
+    "JUnit.PalindromeCheckerTest.executor": "Run",
+    "JUnit.PalindromeMain2Test.executor": "Run",
+    "JUnit.PalindromeManagerTest.executor": "Run",
+    "JUnit.PalindromeTest.executor": "Run",
+    "JUnit.ProductSearchServiceTest.executor": "Run",
+    "JUnit.ProductServiceTest.executor": "Run",
+    "JUnit.ProductValidatorTest.executor": "Run",
+    "JUnit.SelectionSortTest.executor": "Run",
+    "JUnit.SelectionSortTest.shouldSortUnsortedArray.executor": "Run",
+    "JUnit.SortingAlgorithmsTest.executor": "Run",
+    "JUnit.SortingAlgorithmsTest.testBubbleSort.executor": "Run",
+    "JUnit.TextProcessorTest.executor": "Run",
+    "JUnit.posle_poboljsanja in NSI_Tutorijal.executor": "Run",
+    "JUnit.pre_poboljsanja in NSI_Tutorijal.executor": "Run",
+    "JUnit.prompt1 in NSI_Tutorijal.executor": "Run",
+    "JUnit.prompt3 in NSI_Tutorijal.executor": "Run",
+    "Maven.NSI_Tutorijal [clean].executor": "Run",
+    "Maven.NSI_Tutorijal [compile].executor": "Run",
+    "Maven.NSI_Tutorijal [test].executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/Djordje/elfak/Master/NSI/Tutorijal/NSI_Tutorijal/testdoc",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "terminal",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\Djordje\elfak\Master\NSI\Tutorijal\NSI_Tutorijal\testdoc" />
       <recent name="E:\Djordje\elfak\Master\NSI\Tutorijal\NSI_Tutorijal\src\test\java\org\example\prompt3\posle_poboljsanja" />
       <recent name="E:\Djordje\elfak\Master\NSI\Tutorijal\NSI_Tutorijal\src\main\java\org\example\prompt3\posle_poboljsanja" />
     </key>
@@ -210,7 +215,7 @@
       <workItem from="1796318563945" duration="2255000" />
       <workItem from="1796472924222" duration="2916000" />
       <workItem from="1797084107120" duration="684000" />
-      <workItem from="1797253395916" duration="696000" />
+      <workItem from="1797253395916" duration="1855000" />
     </task>
     <servers />
   </component>
