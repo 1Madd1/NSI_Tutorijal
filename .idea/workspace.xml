@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dc0d5e63-026a-41a3-b215-40b8ef13d63e" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/testdoc/README_NSI_Tutorijal.md" beforeDir="false" afterPath="$PROJECT_DIR$/testdoc/README_NSI_Tutorijal.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,6 +46,7 @@
     "Application.SortingPerformanceTest.executor": "Run",
     "Application.TextToClassConverterMain.executor": "Run",
     "Application.TextToClassConverterMain2.executor": "Run",
+    "JUnit.All in NSI_Tutorijal.executor": "Run",
     "JUnit.AllSortingAlgorithmsTest.executor": "Run",
     "JUnit.BubbleSortTest.executor": "Run",
     "JUnit.DocumentReaderTest.executor": "Run",
@@ -106,7 +108,7 @@
       <recent name="org.example.prompt3.posle_poboljsanja.service" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.TextToClassConverterMain2">
+  <component name="RunManager" selected="JUnit.All in NSI_Tutorijal">
     <configuration name="AlgorithmTests" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.prompt2.pre_poboljsanja.AlgorithmTests" />
       <module name="NSI_Tutorijal" />
@@ -146,6 +148,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="All in NSI_Tutorijal" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="NSI_Tutorijal" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="SortingAlgorithmsTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="NSI_Tutorijal" />
       <extension name="coverage">
@@ -161,29 +171,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SortingAlgorithmsTest.testBubbleSort" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="NSI_Tutorijal" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="org.example.prompt2.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="org.example.prompt2" />
-      <option name="MAIN_CLASS_NAME" value="org.example.prompt2.SortingAlgorithmsTest" />
-      <option name="METHOD_NAME" value="testBubbleSort" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.All in NSI_Tutorijal" />
         <item itemvalue="Application.TextToClassConverterMain2" />
         <item itemvalue="Application.TextToClassConverterMain" />
         <item itemvalue="JUnit.SortingAlgorithmsTest" />
         <item itemvalue="Application.AlgorithmTests" />
-        <item itemvalue="JUnit.SortingAlgorithmsTest.testBubbleSort" />
       </list>
     </recent_temporary>
   </component>
@@ -215,7 +209,7 @@
       <workItem from="1796318563945" duration="2255000" />
       <workItem from="1796472924222" duration="2916000" />
       <workItem from="1797084107120" duration="684000" />
-      <workItem from="1797253395916" duration="3243000" />
+      <workItem from="1797253395916" duration="4062000" />
     </task>
     <servers />
   </component>
