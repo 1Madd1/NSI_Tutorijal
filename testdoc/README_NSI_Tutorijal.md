@@ -5,23 +5,35 @@
 1. [Opis projekta](#1-opis-projekta)
 2. [Problem i motivacija](#2-problem-i-motivacija)
 3. [Tehnike promptovanja i primeri](#3-tehnike-promptovanja-i-primeri)
-   - [3.1 Prompt 1 – Promptovanje zasnovano na ograničenjima (Constraint-based Prompting)](#31-prompt-1--promptovanje-zasnovano-na-ograničenjima-constraint-based-prompting)
-   - [3.2 Prompt 2 – Promptovanje zasnovano na ulozi (Role Prompting)](#32-prompt-2--promptovanje-zasnovano-na-ulozi-role-prompting)
-   - [3.3 Prompt 3 – Planiranje pre generisanja koda (Plan-first Prompting)](#33-prompt-3--planiranje-pre-generisanja-koda-plan-first-prompting)
-   - [3.4 Prompt 4 – Promptovanje pomoću primera (Few-Shot Prompting)](#34-prompt-4-–promptovanje-pomoću-primera-few-shot-prompting))
-   - [3.5 Prompt 5 – Iterativno promptovanje (Iterative Prompting)](#35-prompt-5-–iterativno-promptovanje-iterative-prompting)
+   - [3.1. Prompt 1 – Promptovanje zasnovano na ograničenjima (Constraint-based Prompting)](#31-prompt-1--promptovanje-zasnovano-na-ograničenjima-constraint-based-prompting)
+   - [3.2. Prompt 2 – Promptovanje zasnovano na ulozi (Role Prompting)](#32-prompt-2--promptovanje-zasnovano-na-ulozi-role-prompting)
+   - [3.3. Prompt 3 – Planiranje pre generisanja koda (Plan-first Prompting)](#33-prompt-3--planiranje-pre-generisanja-koda-plan-first-prompting)
+   - [3.4. Prompt 4 – Promptovanje pomoću primera (Few-Shot Prompting)](#34-prompt-4--promptovanje-pomoću-primera-few-shot-prompting))
+   - [3.5. Prompt 5 – Iterativno promptovanje (Iterative Prompting)](#35-prompt-5--iterativno-promptovanje-iterative-prompting)
 4. [Metodologija rada i poređenje](#4-metodologija-rada-i-poređenje)
 5. [Struktura repozitorijuma](#5-struktura-repozitorijuma)
 6. [Tehnologije i alati](#6-tehnologije-i-alati)
 7. [Preduslovi i troškovi](#7-preduslovi-i-troškovi)
-   - [7.1 Preduslovi](#71-preduslovi)
-   - [7.2 Nalozi, pretplate i hardver](#72-nalozi-pretplate-i-hardver)
-   - [7.3 Procena troškova i datum provere](#73-procena-troškova-i-datum-provere)
+   - [7.1. Preduslovi](#71-preduslovi)
+   - [7.2. Nalozi, pretplate i hardver](#72-nalozi-pretplate-i-hardver)
+   - [7.3. Procena troškova i datum provere](#73-procena-troškova-i-datum-provere)
 8. [Preduslovi i troškovi](#preduslovi-i-troškovi)
-9. [Ograničenja](#ograničenja)
-10. [Upotreba AI-ja](#upotreba-ai-ja)
-11. [Zaključak](#zaključak)
-12. [Literatura](#literatura)
+   - [8.1. Preuzimanje projekta](#81-preuzimanje-projekta)
+   - [8.2. Provera instaliranih alata](#82-provera-instaliranih-alata)
+   - [8.3. Otvaranje u IntelliJ IDEA](#83-otvaranje-u-intellij-idea)
+   - [8.4. Izgradnja projekta](#84-izgradnja-projekta)
+   - [8.5. Pokretanje testova](#85-pokretanje-testova)
+   - [8.6. Pokretanje pojedinačnih primera](#86-pokretanje-pojedinačnih-primera)
+9. [Testiranje i reprodukcija eksperimenata](#9-testiranje-i-reprodukcija-eksperimenata)
+   - [9.1. Automatizovani testovi](#91-automatizovani-testovi)
+   - [9.2. Ponavljanje prompt eksperimenata](#92-ponavljanje-prompt-eksperimenata)
+10. [Ograničenja](#10-ograničenja)
+11. [Upotreba AI-ja](#11-upotreba-ai--ja)Korišćeni AI alat
+   - [11.1. Korišćeni AI alat](#111-korišćeni-ai-alat)
+   - [11.2. Način korišćenja](#112-način-korišćenja)
+   - [11.3. Odgovornost i provera AI generisanog sadržaja](#113-odgovornost-i-provera-ai-generisanog-sadržaja)
+12. [Zaključak](#12-zaključak)
+13. [Literatura i korisni izvori](#13-literatura-i-korisni-izvori)
 
 ## 1. Opis projekta
 
@@ -152,7 +164,7 @@ NSI_Tutorijal/
             └── prompt3/
 ```
 
-Svaki `promptN` direktorijum predstavlja jedan eksperiment. U okviru njega:
+Svaki `prompt[N]` direktorijum predstavlja jedan eksperiment. U okviru njega:
 - `pre_poboljsanja` sadrži početni prompt, odgovor i, gde je primenljivo, početni kod;
 - `posle_poboljsanja` sadrži unapređeni prompt, odgovor i, gde je primenljivo, unapređeni kod.
 
@@ -221,7 +233,7 @@ cd NSI_Tutorijal
 
 ```bash
 java -version
-mvn -version
+javac -version
 ```
 
 Potrebno je da Java bude verzije 21 ili kompatibilna instalacija JDK-a koja omogućava kompajliranje za Java 21.
@@ -240,25 +252,16 @@ Izgradnja projekta može se izvrši na side menu za maven i kliknite prvo na cle
 
 ![Clean i compile projekta](../slike_za_dokumentaciju/Slika1_za_dokumentaciju.png)
 
-Ova komanda briše prethodne rezultate izgradnje i kompajlira izvorni kod.
+Prva komanda briše prethodne rezultate izgradnje, a druga kompajlira izvorni kod.
 
 ### 8.5. Pokretanje testova
 
-```bash
-mvn test
-```
+Isto kao u prethodnoj slici možete da otvorite side menu i kliknite na test:
 
-Maven kompajlira testove i izvršava ih pomoću Maven Surefire Plugina. Rezultati testiranja nalaze se u:
+![Test projekta](../slike_za_dokumentaciju/Slika1_za_dokumentaciju.png)
 
-```text
-target/surefire-reports/
-```
-
-Za izgradnju projekta bez izvršavanja testova može se koristiti:
-
-```bash
-mvn clean package -DskipTests
-```
+Ova opcija pokreće sve testove u projektu. Ako želite da vidite malo detaljnije rezultate tetsova u konzoli, kliknite desni klik na folder java iz foldera test
+i kliknite 'Run Tests in 'java''.
 
 ### 8.6. Pokretanje pojedinačnih primera
 
@@ -280,12 +283,6 @@ Prompt 2 sadrži implementacije algoritama sortiranja koje se proveravaju kroz J
 
 ### 9.1. Automatizovani testovi
 
-Testovi se izvršavaju komandom:
-
-```bash
-mvn test
-```
-
 U projektu su prisutni testovi za:
 - **Prompt 1:** `ProductServiceTest` i `ProductValidatorTest`;
 - **Prompt 2:** `SortingAlgorithmsTest`;
@@ -305,7 +302,7 @@ Da bi se ponovio eksperiment:
 6. Sačuvati odgovor i uporediti ga sa prethodnim.
 7. Ako odgovor sadrži kod, pregledati ga, razumeti i proveriti kroz odgovarajuće testove pre korišćenja.
 
-Koristiti odvojene razgovore za početni i unapređeni prompt kako prethodni kontekst ne bi uticao na poređenje. Za Prompt 5, čija je suština iterativno postavljanje pitanja, dodatna pitanja se postavljaju u istom razgovoru jer je kontinuitet konteksta deo same tehnike.
+Koristiti odvojene razgovore (otvoriti novi window u incognito mode) za početni i unapređeni prompt kako prethodni kontekst ne bi uticao na poređenje. Za Prompt 5, čija je suština iterativno postavljanje pitanja, dodatna pitanja se postavljaju u istom razgovoru jer je kontinuitet konteksta deo same tehnike.
 
 ## 10. Ograničenja
 
