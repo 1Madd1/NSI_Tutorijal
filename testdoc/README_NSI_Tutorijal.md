@@ -5,7 +5,7 @@
 1. [Opis projekta](#1-opis-projekta)
 2. [Problem i motivacija](#2-problem-i-motivacija)
 3. [Tehnike promptovanja i primeri](#3-tehnike-promptovanja-i-primeri)
-   - [3.1 Prompt 1 – Promptovanje zasnovano na ograničenjima (Constraint-based Prompting)](#31-prompt-1-–promptovanje-zasnovano-na-ograničenjima-constraint-based-prompting)
+   - [3.1 Prompt 1 – Promptovanje zasnovano na ograničenjima (Constraint-based Prompting)](#31-prompt-1-promptovanje-zasnovano-na-ograničenjima-constraint-based-prompting)
    - [3.2 Prompt 2 – Promptovanje zasnovano na ulozi (Role Prompting)](#32-prompt-2-–promptovanje-zasnovano-na-ulozi-role-prompting)
    - [3.3 Prompt 3 – Planiranje pre generisanja koda (Plan-first Prompting)](#33-prompt-3-–planiranje-pre-generisanja-koda-plan-first-prompting)
    - [3.4 Prompt 4 – Promptovanje pomoću primera (Few-Shot Prompting)](#34-prompt-4-–promptovanje-pomoću-primera-few-shot-prompting))
