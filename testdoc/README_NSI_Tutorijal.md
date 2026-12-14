@@ -29,9 +29,9 @@
    - [9.2. Ponavljanje prompt eksperimenata](#92-ponavljanje-prompt-eksperimenata)
 10. [Ograničenja](#10-ograničenja)
 11. [Upotreba AI-ja](#11-upotreba-ai-ja)
-   - [11.1. Korišćeni AI alat](#111-korišćeni-ai-alat)
-   - [11.2. Način korišćenja](#112-način-korišćenja)
-   - [11.3. Odgovornost i provera AI generisanog sadržaja](#113-odgovornost-i-provera-ai-generisanog-sadržaja)
+    - [11.1. Korišćeni AI alat](#111-korišćeni-ai-alat)
+    - [11.2. Način korišćenja](#112-način-korišćenja)
+    - [11.3. Odgovornost i provera AI generisanog sadržaja](#113-odgovornost-i-provera-ai-generisanog-sadržaja)
 12. [Zaključak](#12-zaključak)
 13. [Literatura i korisni izvori](#13-literatura-i-korisni-izvori)
 
